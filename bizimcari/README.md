@@ -79,7 +79,10 @@ docker run -d --name bizimcari -p 127.0.0.1:3000:3000 -v bizimcari-data:/data \
 - **Plan satışı:** Müşteri "Planlar" sayfasından talep gönderir (havale/EFT). Siz "Satış Yönetimi" sayfasında ödemeyi görüp onaylarsınız; plan 30 gün açılır. IBAN bilginizi aynı sayfadan girin.
 - **Şifre sıfırlama:** `node server.js --sifre musteri@ornek.com yeniSifre123` (açık oturumlar kapatılır). E-postayla otomatik sıfırlama yoktur.
 - **Yedek:** `data/` klasörünü düzenli kopyalayın (ör. gece `sqlite3 data/bizimcari.db ".backup yedek.db"`).
-- **Güncelleme:** `public/index.html` dosyasını değiştirip sayfayı yenilemek yeterlidir; sunucuyu yeniden başlatmanız gerekmez.
+- **Güncelleme:** `public` klasörünün tamamını değiştirip sayfayı yenilemek yeterlidir; `data/` klasörüne dokunmayın, önce yedek alın; sunucuyu yeniden başlatmanız gerekmez.
+
+- **Gelen Faturalar:** Portaldan indirdiğiniz e-Fatura XML dosyalarını (veya XML içeren ZIP dosyasını) "Gelen Faturalar" sayfasından yükleyin. Siz onaylamadan cari ve stok değişmez. Onaylanan fatura, ödendi olarak işaretlenmediyse geri alınabilir. Portaldan otomatik çekme henüz yoktur.
+- **Testler:** `node --test test/*.test.js`
 
 ## 5. Bilmeniz gerekenler (dürüst sınırlar)
 
