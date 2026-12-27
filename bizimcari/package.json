@@ -1,0 +1,8 @@
+{
+  "name": "bizimcari-net",
+  "version": "1.0.0",
+  "private": true,
+  "description": "bizimcari.net bulut ön muhasebe — kendi sunucunuzda çalışan sürüm",
+  "engines": { "node": ">=22.5" },
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js" }
+}
